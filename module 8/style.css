@@ -1,0 +1,143 @@
+/* Jordyn Rylander
+CSD 430
+12/6/2026*/
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px 20px;
+    background: #faf7f2;
+    color: #354238;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border: 1px solid #d8e2d5;
+    border-radius: 12px;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+}
+
+h1 {
+    color: #48634d;
+}
+
+h2, h3 {
+    color: #85545f;
+}
+
+form {
+    max-width: 550px;
+    margin: 24px 0;
+}
+
+label {
+    font-weight: bold;
+}
+
+input:not([type="hidden"]), select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #94a68f;
+    border-radius: 6px;
+    background: white;
+    color: #354238;
+    font: inherit;
+}
+
+button {
+    margin-top: 15px;
+    padding: 12px 22px;
+    background: #48634d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font: inherit;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #354c39;
+}
+
+a {
+    color: #85545f;
+    text-underline-offset: 3px;
+}
+
+a:hover {
+    color: #603843;
+}
+
+li {
+    margin-bottom: 12px;
+}
+
+input:focus, select:focus,
+button:focus-visible, a:focus-visible {
+    outline: 3px solid #ac737f;
+    outline-offset: 3px;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    margin: 20px 0;
+    border-collapse: collapse;
+    background: white;
+}
+
+caption {
+    padding: 10px;
+    font-weight: bold;
+    text-align: left;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #d3ddd0;
+    text-align: left;
+}
+
+th {
+    background: #dfe9da;
+}
+
+tbody tr:nth-child(even) {
+    background: #f9ecee;
+}
+
+[role="status"] {
+    padding: 12px;
+    background: #dfe9da;
+    border-radius: 6px;
+}
+
+[role="alert"] {
+    padding: 12px;
+    background: #f5dce2;
+    color: #743342;
+    border-radius: 6px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    .container {
+        padding: 18px;
+    }
+}
